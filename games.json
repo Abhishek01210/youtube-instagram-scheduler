@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Grand Theft Auto VI",
+    "aliases": [
+      "GTA 6",
+      "GTA6",
+      "GTA VI",
+      "Grand Theft Auto VI",
+      "Grand Theft Auto 6"
+    ],
+    "title": [
+      "gta",
+      "gta6",
+      "grandtheftauto"
+    ],
+    "extra": [
+      "gaming",
+      "playstation",
+      "xbox"
+    ]
+  },
+  {
+    "name": "Grand Theft Auto V",
+    "aliases": [
+      "GTA V",
+      "GTA 5",
+      "GTA5",
+      "Grand Theft Auto 5",
+      "Grand Theft Auto V"
+    ],
+    "title": [
+      "gta",
+      "gta5",
+      "grandtheftauto"
+    ],
+    "extra": [
+      "gaming",
+      "playstation",
+      "xbox"
+    ]
+  },
+  {
+    "name": "Attack on Titan 3",
+    "aliases": [
+      "Attack on Titan 3",
+      "AOT3",
+      "AOT 3"
+    ],
+    "title": [
+      "aot",
+      "attackontitan",
+      "attackontitan3"
+    ],
+    "extra": [
+      "aot3",
+      "gaming",
+      "playstation",
+      "xbox"
+    ]
+  },
+  {
+    "name": "Attack on Titan",
+    "aliases": [
+      "Attack on Titan",
+      "AOT"
+    ],
+    "title": [
+      "aot",
+      "attackontitan",
+      "attackontitan3"
+    ],
+    "extra": [
+      "gaming",
+      "playstation",
+      "xbox"
+    ]
+  },
+  {
+    "name": "Marvel's Spider-Man",
+    "aliases": [
+      "Marvel's Spider-Man",
+      "Marvel Spider-Man",
+      "Marvels Spiderman",
+      "Marvel Spiderman",
+      "SpiderMan PS4",
+      "Spider Man PS4"
+    ],
+    "title": [
+      "spiderman",
+      "marvelspiderman",
+      "spidermanps4"
+    ],
+    "extra": [
+      "gaming",
+      "playstation"
+    ]
+  },
+  {
+    "name": "Marvel's Spider-Man 2",
+    "aliases": [
+      "Marvel's Spider-Man 2",
+      "Marvels Spiderman 2",
+      "Spider Man 2",
+      "Spiderman 2"
+    ],
+    "title": [
+      "spiderman",
+      "spiderman2",
+      "marvelspiderman"
+    ],
+    "extra": [
+      "gaming",
+      "playstation"
+    ]
+  },
+  {
+    "name": "Attack on Titan 2",
+    "aliases": [
+      "Attack on Titan 2",
+      "AOT 2",
+      "AOT2"
+    ],
+    "title": [
+      "aot",
+      "attackontitan",
+      "aot2"
+    ],
+    "extra": [
+      "gaming",
+      "playstation",
+      "xbox"
+    ]
+  },
+  {
+    "name": "Marvel's Spider-Man: Miles Morales",
+    "aliases": [
+      "Miles Morales",
+      "Marvels Spiderman Miles Morales"
+    ],
+    "title": [
+      "spiderman",
+      "milesmorales",
+      "marvelspiderman"
+    ],
+    "extra": [
+      "gaming",
+      "playstation"
+    ]
+  }
+]

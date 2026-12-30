@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: drive-video-scheduler
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -B -u server.py
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SCHEDULER_CONFIG
+        sync: false
